@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-color: aquamarine;
+}
+
+.heading{
+    border: 1px solid black;
+    padding: 0 10px 0 10px;
+    border-radius: 14px;
+    background-color: white;
+}
+
+h1{
+    color: rgb(192, 41, 109)
+}
